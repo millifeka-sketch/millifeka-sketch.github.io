@@ -16,6 +16,8 @@
         "ሚሊዮን ፍቃዱ እባላለሁ — አይነስውር ሶፍትዌር ዴቨሎፐር፣ የአማርኛ መምህር እና የተደራሽነት አማካሪ። «ቴክኖሎጂን ያለእንቅፋት» በሚል እምነት ለኢትዮጵያና ለዓለም ተጠቃሚዎች ተደራሽ Android፣ Desktop፣ NVDA እና ኦፍላይን AI አፕሊኬሽኖችን እገነባለሁ።",
       hero_cta_projects: "ስራዎቼን ይመልከቱ",
       hero_cta_contact: "ያግኙኝ",
+      photo_caption: "ሚሊዮን ፍቃዱ — ቴክኖሎጂን ያለእንቅፋት",
+      photo_alt: "ሚሊዮን ፍቃዱ ላፕቶፑ ላይ እየሰራ",
       stat_projects_label: "የማስተማር ልምድ",
       stat_years_value: "16+ ዓመታት",
       stat_platforms_label: "ዋና ዋና ፕሮጀክቶች",
@@ -141,6 +143,8 @@
         "I am Million Fekadu — a blind software developer, Amharic teacher, and accessibility advisor. Guided by the belief \"Technology Without Barriers,\" I build accessible Android, desktop, NVDA, and offline AI applications for Ethiopia and the world.",
       hero_cta_projects: "Explore Projects",
       hero_cta_contact: "Get in Touch",
+      photo_caption: "Million Fekadu — Technology Without Barriers",
+      photo_alt: "Million Fekadu working on his laptop",
       stat_projects_label: "Teaching Experience",
       stat_years_value: "16+ Years",
       stat_platforms_label: "Featured Projects",
@@ -512,6 +516,10 @@
     });
     langBtn.textContent = dict.lang_btn;
     langBtn.setAttribute("aria-pressed", String(lang === "en"));
+    const heroPhoto = document.getElementById("hero-photo");
+    if (heroPhoto && dict.photo_alt) {
+      heroPhoto.setAttribute("alt", dict.photo_alt);
+    }
     renderProjects();
   }
 
