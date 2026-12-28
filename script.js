@@ -114,7 +114,18 @@
       eco_3_body: "ለTalkBack ምቹ ቻት፣ ሁለንተናዊ የመልዕክት እርምጃዎች፣ ፕሮ ኦዲዮ እና ቀጥታ ሬዲዮ።",
       contact_eyebrow: "ግንኙነት",
       contact_title: "አብረን እንስራ",
-      contact_body: "ስለ ተደራሽነት ቴክኖሎጂ፣ አዳዲስ ፕሮጀክቶች፣ ትብብር ወይም አስተያየት ለመላክ በቀጥታ በኢሜይል ያግኙኝ።",
+      contact_body: "ስለ ተደራሽነት ቴክኖሎጂ፣ አዳዲስ ፕሮጀክቶች፣ ትብብር ወይም አስተያየት ለመላክ በቀጥታ ከታች ባለው ፎርም ወይም በኢሜይል/ስልክ ያግኙኝ።",
+      form_title: "እዚህ ቀጥታ መልዕክት ይላኩ",
+      form_name_label: "ስምዎ",
+      form_name_ph: "ሙሉ ስም",
+      form_email_label: "ኢሜይልዎ (መልስ እንድንልክልዎ)",
+      form_email_ph: "name@example.com",
+      form_msg_label: "መልዕክትዎ",
+      form_msg_ph: "ሐሳብዎን፣ ጥያቄዎን ወይም የትብብር መልዕክትዎን እዚህ ይጻፉ...",
+      form_submit: "መልዕክት ላክ",
+      form_sending: "መልዕክትዎ በመላክ ላይ ነው...",
+      form_sent: "✓ መልዕክትዎ በተሳካ ሁኔታ ተልኳል! በቅርቡ እመልስልዎታለሁ።",
+      form_err: "መልዕክቱ አሁን አልተላከም — እባክዎ ቀጥታ ወደ millifeka@gmail.com ይላኩ።",
       copy_email: "ኢሜይል ኮፒ አድርግ",
       email_copied: "millifeka@gmail.com ተቀድቷል!",
       privacy_link: "የMilligram Privacy Policy",
@@ -242,7 +253,18 @@
       contact_eyebrow: "Contact",
       contact_title: "Let's build something meaningful",
       contact_body:
-        "Reach out for accessibility collaborations, software ideas, testing feedback, or community partnerships.",
+        "Reach out via the direct message form, email, phone, or Telegram for accessibility collaborations, ideas, testing feedback, or partnerships.",
+      form_title: "Send a Direct Message",
+      form_name_label: "Your Name",
+      form_name_ph: "Full name",
+      form_email_label: "Your Email (for reply)",
+      form_email_ph: "name@example.com",
+      form_msg_label: "Your Message",
+      form_msg_ph: "Write your question, idea, or collaboration message here...",
+      form_submit: "Send Message",
+      form_sending: "Sending your message...",
+      form_sent: "✓ Message sent successfully! I will get back to you soon.",
+      form_err: "Could not send right now — please email millifeka@gmail.com directly.",
       copy_email: "Copy Email",
       email_copied: "Copied millifeka@gmail.com to clipboard!",
       privacy_link: "Milligram Privacy Policy",
@@ -514,6 +536,12 @@
         el.textContent = dict[key];
       }
     });
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-placeholder");
+      if (typeof dict[key] === "string") {
+        el.setAttribute("placeholder", dict[key]);
+      }
+    });
     langBtn.textContent = dict.lang_btn;
     langBtn.setAttribute("aria-pressed", String(lang === "en"));
     const heroPhoto = document.getElementById("hero-photo");
@@ -686,6 +714,43 @@
       closeModal();
     }
   });
+
+  const contactForm = document.getElementById("contact-form");
+  const cfStatus = document.getElementById("cf-status");
+  const cfSubmit = document.getElementById("cf-submit");
+  if (contactForm && cfStatus && cfSubmit) {
+    contactForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const dict = I18N[lang];
+      cfStatus.className = "form-status";
+      cfStatus.textContent = dict.form_sending;
+      announce(dict.form_sending);
+      cfSubmit.disabled = true;
+      try {
+        const res = await fetch("https://formsubmit.co/ajax/millifeka@gmail.com", {
+          method: "POST",
+          headers: { Accept: "application/json" },
+          body: new FormData(contactForm)
+        });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        if (data.success === "true" || data.success === true) {
+          cfStatus.className = "form-status ok";
+          cfStatus.textContent = dict.form_sent;
+          announce(dict.form_sent);
+          contactForm.reset();
+        } else {
+          throw new Error(data.message || "Failed");
+        }
+      } catch (_) {
+        cfStatus.className = "form-status err";
+        cfStatus.textContent = dict.form_err;
+        announce(dict.form_err);
+      } finally {
+        cfSubmit.disabled = false;
+      }
+    });
+  }
 
   applyTranslations();
 })();

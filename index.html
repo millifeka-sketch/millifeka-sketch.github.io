@@ -358,23 +358,48 @@
     </section>
 
     <section id="contact" class="section section-alt">
-      <div class="container contact-box">
-        <div>
+      <div class="container contact-layout">
+        <div class="contact-info">
           <p class="eyebrow" data-i18n="contact_eyebrow">ግንኙነት</p>
           <h2 data-i18n="contact_title">አብረን እንስራ</h2>
           <p data-i18n="contact_body">
-            ስለ ተደራሽነት ቴክኖሎጂ፣ አዳዲስ ፕሮጀክቶች፣ ትብብር ወይም አስተያየት ለመላክ በቀጥታ በኢሜይል ያግኙኝ።
+            ስለ ተደራሽነት ቴክኖሎጂ፣ አዳዲስ ፕሮጀክቶች፣ ትብብር ወይም አስተያየት ለመላክ በቀጥታ ከታች ባለው ፎርም ወይም በኢሜይል/ስልክ ያግኙኝ።
           </p>
+
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:millifeka@gmail.com">millifeka@gmail.com</a>
+            <button id="copy-email-btn" class="btn btn-secondary" type="button" data-i18n="copy_email">ኢሜይል ኮፒ አድርግ</button>
+            <a class="btn btn-secondary" href="tel:+251910294786" aria-label="Call +251 910 294 786">📞 +251 910 294 786</a>
+            <a class="btn btn-secondary" href="tel:+251703294786" aria-label="Call +251 703 294 786">📞 +251 703 294 786</a>
+            <a class="btn btn-secondary" href="https://t.me/millionael" target="_blank" rel="noopener noreferrer" aria-label="Telegram @millionael">Telegram: @millionael</a>
+            <a class="btn btn-ghost" href="https://millifeka-sketch.github.io/milligram-privacy/" target="_blank" rel="noopener noreferrer" data-i18n="privacy_link">የMilligram Privacy Policy</a>
+          </div>
         </div>
 
-        <div class="contact-actions">
-          <a class="btn btn-primary" href="mailto:millifeka@gmail.com">millifeka@gmail.com</a>
-          <button id="copy-email-btn" class="btn btn-secondary" type="button" data-i18n="copy_email">ኢሜይል ኮፒ አድርግ</button>
-          <a class="btn btn-secondary" href="tel:+251910294786" aria-label="Call +251 91 029 4786">📞 +251 910 294 786</a>
-          <a class="btn btn-secondary" href="tel:+251703294786" aria-label="Call +251 70 329 4786">📞 +251 703 294 786</a>
-          <a class="btn btn-secondary" href="https://t.me/millionael" target="_blank" rel="noopener noreferrer" aria-label="Telegram @millionael">Telegram: @millionael</a>
-          <a class="btn btn-ghost" href="https://millifeka-sketch.github.io/milligram-privacy/" target="_blank" rel="noopener noreferrer" data-i18n="privacy_link">የMilligram Privacy Policy</a>
-        </div>
+        <form id="contact-form" class="contact-form" action="https://formsubmit.co/millifeka@gmail.com" method="POST">
+          <h3 data-i18n="form_title">እዚህ ቀጥታ መልዕክት ይላኩ</h3>
+          <input type="hidden" name="_subject" value="New message from millifeka-sketch.github.io">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="form-field">
+            <label for="cf-name" data-i18n="form_name_label">ስምዎ</label>
+            <input id="cf-name" name="name" type="text" required autocomplete="name" placeholder="ሙሉ ስም" data-i18n-placeholder="form_name_ph">
+          </div>
+
+          <div class="form-field">
+            <label for="cf-email" data-i18n="form_email_label">ኢሜይልዎ (መልስ እንድንልክልዎ)</label>
+            <input id="cf-email" name="email" type="email" required autocomplete="email" placeholder="name@example.com" data-i18n-placeholder="form_email_ph">
+          </div>
+
+          <div class="form-field">
+            <label for="cf-message" data-i18n="form_msg_label">መልዕክትዎ</label>
+            <textarea id="cf-message" name="message" rows="5" required placeholder="ሐሳብዎን፣ ጥያቄዎን ወይም የትብብር መልዕክትዎን እዚህ ይጻፉ..." data-i18n-placeholder="form_msg_ph"></textarea>
+          </div>
+
+          <button id="cf-submit" class="btn btn-primary form-submit" type="submit" data-i18n="form_submit">መልዕክት ላክ</button>
+          <p id="cf-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
   </main>
