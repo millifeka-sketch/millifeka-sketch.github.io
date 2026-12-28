@@ -936,6 +936,26 @@ body.light-theme .site-header {
   margin-top: 1.5rem;
 }
 
+.cv-demo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.25rem;
+}
+
+.cv-demo-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.cv-demo-card p {
+  flex-grow: 1;
+}
+
+.card-actions {
+  margin-top: 1.2rem;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
