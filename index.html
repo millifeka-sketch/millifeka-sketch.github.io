@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ሚሊዮን ፍቃዱ | Million Fekadu — Blind Software Developer & Educator</title>
+  <meta name="description" content="Personal portfolio of Million Fekadu (ሚሊዮን ፍቃዱ) — blind software developer, 16-year Amharic educator, accessibility advisor, and builder of assistive technology for Ethiopia and the world.">
+  <meta name="theme-color" content="#07171c">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">ወደ ዋናው ይዘት ዝለል</a>
+  <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Million Fekadu Home">
+        <span class="brand-mark" aria-hidden="true">M</span>
+        <span class="brand-text" data-i18n="brand">ሚሊዮን ፍቃዱ</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about" data-i18n="nav_about">ስለ እኔ</a>
+        <a href="#impact" data-i18n="nav_impact">ልምድና አስተዋጽኦ</a>
+        <a href="#skills" data-i18n="nav_skills">ክህሎቶች</a>
+        <a href="#projects" data-i18n="nav_projects">ስራዎቼ</a>
+        <a href="#services" data-i18n="nav_services">አገልግሎቶች</a>
+        <a href="#faq" data-i18n="nav_faq">ጥያቄዎች</a>
+        <a href="#contact" data-i18n="nav_contact">አግኙኝ</a>
+      </nav>
+
+      <div class="header-controls">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false" aria-label="Switch color theme" title="Theme">
+          <span aria-hidden="true" id="theme-icon">☀</span>
+        </button>
+        <button id="lang-toggle" class="lang-btn" type="button" aria-pressed="false">
+          English
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="hero">
+      <div class="hero-glow hero-glow-left" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-right" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow" data-i18n="hero_eyebrow">ቴክኖሎጂን ያለእንቅፋት! • አይነስውር ሶፍትዌር ዴቨሎፐር • መምህር</p>
+        <h1 data-i18n="hero_title">ሁሉም ሰው ቴክኖሎጂን ያለምንም እንቅፋት መጠቀም አለበት።</h1>
+        <p class="hero-lead" data-i18n="hero_lead">
+          ሚሊዮን ፍቃዱ እባላለሁ — አይነስውር ሶፍትዌር ዴቨሎፐር፣ የአማርኛ መምህር እና የተደራሽነት አማካሪ።
+          «ቴክኖሎጂን ያለእንቅፋት» በሚል እምነት ለኢትዮጵያና ለዓለም ተጠቃሚዎች ተደራሽ Android፣ Desktop፣ NVDA እና ኦፍላይን AI አፕሊኬሽኖችን እገነባለሁ።
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects" data-i18n="hero_cta_projects">ስራዎቼን ይመልከቱ</a>
+          <a class="btn btn-secondary" href="#contact" data-i18n="hero_cta_contact">ያግኙኝ</a>
+        </div>
+
+        <dl class="hero-stats" aria-label="Key highlights">
+          <div class="stat-card">
+            <dt data-i18n="stat_projects_label">የማስተማር ልምድ</dt>
+            <dd data-i18n="stat_years_value">16+ ዓመታት</dd>
+          </div>
+          <div class="stat-card">
+            <dt data-i18n="stat_platforms_label">ዋና ዋና ፕሮጀክቶች</dt>
+            <dd data-i18n="stat_platforms_value">9+ ተደራሽ አፖች</dd>
+          </div>
+          <div class="stat-card">
+            <dt data-i18n="stat_focus_label">ዋና ትኩረት</dt>
+            <dd data-i18n="stat_focus_value">100% ተደራሽነት (A11y)</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="about_eyebrow">ስለ እኔ</p>
+          <h2 data-i18n="about_title">ማን ነኝ — ትምህርት፣ እምነትና ዓላማ</h2>
+        </div>
+
+        <article class="bio-card">
+          <p data-i18n="bio_p1">
+            ሚሊዮን ፍቃዱ እባላለሁ፤ አይነስውር ሶፍትዌር ዴቨሎፐር ነኝ። «ቴክኖሎጂን ያለእንቅፋት» በሚል መነሻ ሐሳብ ሁሉም ሰው
+            ያለምንም እንቅፋት ቴክኖሎጂን የመጠቀም እኩል መብትና እድል ሊኖረው ይገባል ብዬ አምናለሁ።
+          </p>
+          <p data-i18n="bio_p2">
+            ዋና ስራዬ የአማርኛ መምህር ሲሆን በገላን ቁጥር 2 የመጀመሪያ ደረጃ ትምህርት ቤት ላለፉት 16 ዓመታት እያስተማርኩ እገኛለሁ።
+            ከትምህርት ስራዬ ጎን ለጎን በልዩ ፍላጎትና ቋንቋ ዲፕሎማ፣ በመንግስት እድል የተጠናቀቀ የ5 ሚሊዮን ኮደርስ ሙሉ ትምህርት ሰርተፍኬት
+            እንዲሁም የቤዚክ ኮምፒውተር አሰልጣኞች ሰርተፍኬት አለኝ።
+          </p>
+        </article>
+
+        <div class="about-grid">
+          <article class="surface-card">
+            <h3 data-i18n="about_card1_title">ራዕይ</h3>
+            <p data-i18n="about_card1_body">
+              ተደራሽነት (Accessibility) ከተጨመረ በኋላ የሚስተካከል ነገር ሳይሆን ከመጀመሪያው ጀምሮ የሶፍትዌሩ ዋና መሠረት ነው።
+              TalkBack፣ NVDA፣ JAWS፣ ብሬይል ኪቦርድ እና የድምፅ ቁጥጥር ያለምንም እንቅፋት እንዲሰሩ እቀርጻለሁ።
+            </p>
+          </article>
+
+          <article class="surface-card">
+            <h3 data-i18n="about_card2_title">ለኢትዮጵያ የተበጀ</h3>
+            <p data-i18n="about_card2_body">
+              አማርኛ፣ ትግርኛ፣ አፋን ኦሮሞ እና እንግሊዝኛ ቋንቋዎችን፣ የኢትዮጵያ ቀን አቆጣጠርን፣ የባንክና የTelebirr
+              ደረሰኝ ንባብን እና ዝቅተኛ ኢንተርኔት ላይ የሚሠሩ ኦፍላይን ቴክኖሎጂዎችን ቅድሚያ እሰጣለሁ።
+            </p>
+          </article>
+
+          <article class="surface-card">
+            <h3 data-i18n="about_card3_title">ግላዊነትና ኦፍላይን AI</h3>
+            <p data-i18n="about_card3_body">
+              የተጠቃሚ መረጃ ስልክ ላይ እንዲቆይ የሚያስችሉ የጋራ ኦፍላይን AI ሞዴሎችን (Download/BirhanAI/)፣
+              በአሮጌ ስልኮች ላይ ፍጥነት ሳይቀንስ የሚሠሩ አርኪቴክቸሮችን እና ማስታወቂያ-አልባ መተግበሪያዎችን እፈጥራለሁ።
+            </p>
+          </article>
+        </div>
+
+        <div class="process-strip" role="list" aria-label="Engineering workflow">
+          <div class="process-step" role="listitem">
+            <span class="process-num">01</span>
+            <h3 data-i18n="proc_1_title">እውነተኛ ፍላጎትን ማዳመጥ</h3>
+            <p data-i18n="proc_1_body">በዕለት ተዕለት ኑሮ የሚያጋጥሙ ችግሮችን ከተጠቃሚዎች እይታ በመነሳት በግልጽ መረዳት።</p>
+          </div>
+          <div class="process-step" role="listitem">
+            <span class="process-num">02</span>
+            <h3 data-i18n="proc_2_title">ተደራሽና ኦፍላይን ግንባታ</h3>
+            <p data-i18n="proc_2_body">ዝቅተኛ ዳታና ኢንተርኔት ላይ እንኳን በፍጥነት የሚሠሩ፣ ቀላል እና ንጹህ መፍትሔዎችን መገንባት።</p>
+          </div>
+          <div class="process-step" role="listitem">
+            <span class="process-num">03</span>
+            <h3 data-i18n="proc_3_title">በእውነተኛ መሣሪያ መፈተሽ</h3>
+            <p data-i18n="proc_3_body">በTalkBack፣ NVDA፣ JAWS እና በተለያዩ ስልኮችና ፒሲዎች ላይ በተግባር ማረጋገጥ።</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="impact" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="impact_eyebrow">ትምህርት፣ ሰርተፍኬትና በጎ ፍቃድ</p>
+          <h2 data-i18n="impact_title">ሀገራዊ አስተዋጽኦና የስራ ልምድ</h2>
+          <p class="section-subtitle" data-i18n="impact_subtitle">
+            በትምህርት፣ በስልጠና እና በሀገራዊ የተደራሽነት ፕሮጀክቶች ያበረከትኩት አስተዋጽኦ።
+          </p>
+        </div>
+
+        <div class="impact-grid">
+          <article class="impact-card">
+            <span class="impact-tag" data-i18n="imp_1_tag">መደበኛ ስራ • 16 ዓመታት</span>
+            <h3 data-i18n="imp_1_title">የአማርኛ መምህር — ገላን ቁጥር 2</h3>
+            <p data-i18n="imp_1_body">በገላን ቁጥር 2 የመጀመሪያ ደረጃ ትምህርት ቤት ላለፉት 16 ዓመታት በአማርኛ ቋንቋ ማስተማርና ተማሪዎችን መምራት።</p>
+          </article>
+
+          <article class="impact-card">
+            <span class="impact-tag" data-i18n="imp_2_tag">በጎ ፍቃድ • አሰልጣኝ</span>
+            <h3 data-i18n="imp_2_title">OrCam MyEye ፕሮጀክት አሰልጣኝ</h3>
+            <p data-i18n="imp_2_body">በኢትዮጵያ ጠቅላይ ሚኒስትር እና ቀዳማዊት እመቤት ጽ/ቤት የሚመራ ለአይነስውራን የተዘጋጀው የ«ኦርካም ማይአይ» (OrCam MyEye) ፕሮጀክት ላይ በአሰልጣኝነት ተሳትፌያለሁ።</p>
+          </article>
+
+          <article class="impact-card">
+            <span class="impact-tag" data-i18n="imp_3_tag">በጎ ፍቃድ • IT &amp; ላይብረሪ</span>
+            <h3 data-i18n="imp_3_title">ብርሃን አይነስውራን አዳሪ ት/ቤት</h3>
+            <p data-i18n="imp_3_body">በጠቅላይ ሚኒስትር እና ቀዳማዊት እመቤት ጽ/ቤት በኩል በተገነባው የብርሃን አይነስውራን ሁለተኛ ደረጃ አዳሪ ትምህርት ቤት ውስጥ የዲጂታል ላይብረሪና IT ሩም ማዋቀር ስራ ላይ ተሳትፌያለሁ።</p>
+          </article>
+
+          <article class="impact-card">
+            <span class="impact-tag" data-i18n="imp_4_tag">በጎ ፍቃድ • Accessibility Advisor</span>
+            <h3 data-i18n="imp_4_title">«ምርጫዬ» — የኢትዮጵያ ምርጫ ቦርድ</h3>
+            <p data-i18n="imp_4_body">በኢትዮጵያ ብሔራዊ ምርጫ ቦርድ በኩል በተሰራው የ«ምርጫዬ» ዌብ፣ Android እና iOS መተግበሪያ ላይ የተደራሽነት አማካሪ (Accessibility Advisor) ሆኜ ሰርቻለሁ።</p>
+          </article>
+        </div>
+
+        <div class="cred-strip" role="list" aria-label="Education and certifications">
+          <div class="cred-pill" role="listitem">
+            <strong data-i18n="cred_1_title">የልዩ ፍላጎትና ቋንቋ ዲፕሎማ</strong>
+            <span data-i18n="cred_1_sub">Diploma in Special Needs &amp; Language</span>
+          </div>
+          <div class="cred-pill" role="listitem">
+            <strong data-i18n="cred_2_title">5 ሚሊዮን ኮደርስ — ሙሉ ሰርተፍኬት</strong>
+            <span data-i18n="cred_2_sub">5 Million Coders Initiative (Full Track)</span>
+          </div>
+          <div class="cred-pill" role="listitem">
+            <strong data-i18n="cred_3_title">ቤዚክ ኮምፒውተር አሰልጣኞች ሰርተፍኬት</strong>
+            <span data-i18n="cred_3_sub">Basic Computer Trainer Certificate</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="skills_eyebrow">ቴክኖሎጂ እና ችሎታ</p>
+          <h2 data-i18n="skills_title">ክህሎቶችና የምጠቀምባቸው መሣሪያዎች</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="surface-card">
+            <h3 data-i18n="skill_1_title">ሞባይል እና ኦፍላይን AI</h3>
+            <ul class="clean-list">
+              <li>Kotlin, Jetpack Compose, Java &amp; Flutter</li>
+              <li>Android SDK, CameraX &amp; Foreground Services</li>
+              <li>Google LiteRT (TFLite) &amp; On-device LLMs</li>
+              <li>Tesseract OCR (Amharic, Tigrinya, Oromo, English)</li>
+            </ul>
+          </article>
+          <article class="surface-card">
+            <h3 data-i18n="skill_2_title">Desktop እና Assistive Tech</h3>
+            <ul class="clean-list">
+              <li>Python, PySide6 / Qt6 &amp; wxPython</li>
+              <li>NVDA Screen-Reader Add-ons &amp; Braille Drivers</li>
+              <li>TalkBack, JAWS, Narrator &amp; Braille .BRF</li>
+              <li>Windows Installer &amp; Accessibility Audits</li>
+            </ul>
+          </article>
+          <article class="surface-card">
+            <h3 data-i18n="skill_3_title">ኦዲዮ፣ ሚዲያ እና ግንባታ</h3>
+            <ul class="clean-list">
+              <li>48 kHz Voice Capture, Opus &amp; Dual-Mic Stereo</li>
+              <li>Offline Noise Reduction &amp; Podcast Silence-Skip</li>
+              <li>Supabase, SQLite &amp; Local Encrypted Storage</li>
+              <li>GitHub Actions CI/CD, APK &amp; Play Store AAB</li>
+            </ul>
+          </article>
+          <article class="surface-card">
+            <h3 data-i18n="skill_4_title">የሚደገፉ ቋንቋዎች</h3>
+            <ul class="clean-list">
+              <li data-i18n="lang_am_item">አማርኛ (Amharic)</li>
+              <li data-i18n="lang_ti_item">ትግርኛ (Tigrinya)</li>
+              <li data-i18n="lang_om_item">አፋን ኦሮሞ (Afaan Oromo)</li>
+              <li data-i18n="lang_en_item">እንግሊዝኛ (English)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="projects_eyebrow">የተሰሩ ስራዎች</p>
+          <h2 data-i18n="projects_title">የሶፍትዌር ፖርትፎሊዮ</h2>
+          <p class="section-subtitle" data-i18n="projects_subtitle">
+            ምድብ በመምረጥ ያጣሩ፤ ዝርዝር መረጃ ለማየት ማንኛውንም ፕሮጀክት ይጫኑ።
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true" data-i18n="filter_all">ሁሉም</button>
+          <button class="filter-btn" type="button" data-filter="mobile" aria-pressed="false" data-i18n="filter_mobile">ሞባይል አፖች</button>
+          <button class="filter-btn" type="button" data-filter="desktop" aria-pressed="false" data-i18n="filter_desktop">Desktop &amp; NVDA</button>
+          <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false" data-i18n="filter_ai">AI &amp; ተደራሽነት</button>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="ecosystem" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="eco_eyebrow">የተዋሃደ አሰራር</p>
+          <h2 data-i18n="eco_title">የብርሃን የጋራ ኦፍላይን AI ስነ-ምህዳር</h2>
+          <p class="section-subtitle" data-i18n="eco_subtitle">
+            አንድ ጊዜ የወረደ ኦፍላይን AI ሞዴል በሦስቱም ዋና አፕሊኬሽኖች በጋራ ይሠራል።
+          </p>
+        </div>
+
+        <div class="eco-flow" role="list">
+          <div class="eco-node" role="listitem">
+            <span class="eco-badge">1</span>
+            <h3 data-i18n="eco_1_title">Birhan Reader</h3>
+            <p data-i18n="eco_1_body">OCR፣ ሰነድ ንባብ፣ ብሬይል (.BRF) እና 1-Tap Wi-Fi AI ሞዴል ማውረጃ።</p>
+          </div>
+          <div class="eco-node eco-node-core" role="listitem">
+            <span class="eco-badge">AI</span>
+            <h3>Download/BirhanAI/</h3>
+            <p data-i18n="eco_core_body">የጋራ ኦፍላይን ሞዴል (ለምሳሌ Qwen3 4B / 1.7B / Phi-4-mini) — አንድ ጊዜ ብቻ ይወርዳል፣ ሙሉ ግላዊነት።</p>
+          </div>
+          <div class="eco-node" role="listitem">
+            <span class="eco-badge">2</span>
+            <h3 data-i18n="eco_2_title">Birhan Walk</h3>
+            <p data-i18n="eco_2_body">የካሜራ ራዳር፣ የድምፅ መንገድ መሪ፣ የኪስ ሞድ እና የአደጋ ጊዜ እርዳታ።</p>
+          </div>
+          <div class="eco-node" role="listitem">
+            <span class="eco-badge">3</span>
+            <h3 data-i18n="eco_3_title">Milligram</h3>
+            <p data-i18n="eco_3_body">ለTalkBack ምቹ ቻት፣ ሁለንተናዊ የመልዕክት እርምጃዎች፣ ፕሮ ኦዲዮ እና ቀጥታ ሬዲዮ።</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="srv_eyebrow">ትብብር</p>
+          <h2 data-i18n="srv_title">በምን መርዳት እችላለሁ?</h2>
+          <p class="section-subtitle" data-i18n="srv_subtitle">
+            ለድርጅቶች፣ ለማህበረሰብ ቡድኖች እና ለግለሰብ ፕሮጀክቶች የምሰጣቸው ዋና አገልግሎቶች።
+          </p>
+        </div>
+        <div class="about-grid">
+          <article class="surface-card">
+            <h3 data-i18n="srv_1_title">ተደራሽ ሞባይልና Desktop አፖች</h3>
+            <p data-i18n="srv_1_body">ከመነሻው ለTalkBack፣ NVDA እና ኪቦርድ ተጠቃሚዎች ምቹ የሆኑ የAndroid እና Windows መተግበሪያዎች።</p>
+          </article>
+          <article class="surface-card">
+            <h3 data-i18n="srv_2_title">የኢትዮጵያ ቋንቋ OCR፣ TTS እና AI</h3>
+            <p data-i18n="srv_2_body">አማርኛ፣ ትግርኛ እና ኦሮሚኛ ሰነዶችን፣ ደረሰኞችን እና ኦዲዮን ያለ ኢንተርኔት የሚያስነብቡ መፍትሔዎች።</p>
+          </article>
+          <article class="surface-card">
+            <h3 data-i18n="srv_3_title">የተደራሽነት ፍተሻና NVDA Add-ons</h3>
+            <p data-i18n="srv_3_body">ያሉ ሶፍትዌሮችንና ዌብሳይቶችን በስክሪን ሪደር መፈተሽ፣ ማሻሻል እና ብጁ NVDA add-on መሥራት።</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="faq_eyebrow">ተደጋጋሚ ጥያቄዎች</p>
+          <h2 data-i18n="faq_title">ብዙ ጊዜ የሚጠየቁ ጥያቄዎች</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary data-i18n="faq_1_q">አፖቹ ያለ ኢንተርኔት ይሠራሉ?</summary>
+            <p data-i18n="faq_1_a">አዎ። የBirhan Reader ኦፍላይን OCR፣ የBirhan Walk ካሜራ ራዳር እና አደጋ ጊዜ ቁጥሮች፣ እና በDownload/BirhanAI/ የሚወርዱ ኦፍላይን AI ሞዴሎች ያለ ኢንተርኔት ይሠራሉ።</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq_2_q">በአሮጌ ስልኮች ላይ ይሠራሉ?</summary>
+            <p data-i18n="faq_2_a">አዎ። Birhan Walk እና Birhan Reader የስልኩን አቅም በራሳቸው ፈትሸው ቀላል fallback ስለሚጠቀሙ በአሮጌ ስልኮች ላይም ፍጥነት ሳይቀንስ ይሠራሉ።</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq_3_q">የትኞቹን ስክሪን ሪደሮች ይደግፋሉ?</summary>
+            <p data-i18n="faq_3_a">በAndroid ላይ TalkBack (እና ብሬይል ኪቦርዶች)፣ በWindows ላይ NVDA፣ JAWS እና Narrator ሙሉ በሙሉ ይደገፋሉ።</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq_4_q">አፖቹን እንዴት ማግኘት ወይም አብሮ መሥራት ይቻላል?</summary>
+            <p data-i18n="faq_4_a">በኢሜይል (millifeka@gmail.com)፣ በስልክ (+251 910 294 786 / +251 703 294 786) ወይም በTelegram (@millionael) በቀጥታ ያግኙኝ።</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-box">
+        <div>
+          <p class="eyebrow" data-i18n="contact_eyebrow">ግንኙነት</p>
+          <h2 data-i18n="contact_title">አብረን እንስራ</h2>
+          <p data-i18n="contact_body">
+            ስለ ተደራሽነት ቴክኖሎጂ፣ አዳዲስ ፕሮጀክቶች፣ ትብብር ወይም አስተያየት ለመላክ በቀጥታ በኢሜይል ያግኙኝ።
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:millifeka@gmail.com">millifeka@gmail.com</a>
+          <button id="copy-email-btn" class="btn btn-secondary" type="button" data-i18n="copy_email">ኢሜይል ኮፒ አድርግ</button>
+          <a class="btn btn-secondary" href="tel:+251910294786" aria-label="Call +251 91 029 4786">📞 +251 910 294 786</a>
+          <a class="btn btn-secondary" href="tel:+251703294786" aria-label="Call +251 70 329 4786">📞 +251 703 294 786</a>
+          <a class="btn btn-secondary" href="https://t.me/millionael" target="_blank" rel="noopener noreferrer" aria-label="Telegram @millionael">Telegram: @millionael</a>
+          <a class="btn btn-ghost" href="https://millifeka-sketch.github.io/milligram-privacy/" target="_blank" rel="noopener noreferrer" data-i18n="privacy_link">የMilligram Privacy Policy</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer_copy">© 2026 ሚሊዮን ፍቃዱ (Million Fekadu) — ቴክኖሎጂን ያለእንቅፋት።</p>
+      <p class="footer-note" data-i18n="footer_a11y">በWCAG እና በስክሪን ሪደር ተደራሽነት መርሆች የተገነባ።</p>
+    </div>
+  </footer>
+
+  <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <div class="modal-content" role="document">
+      <div class="modal-header">
+        <div>
+          <p id="modal-category" class="eyebrow"></p>
+          <h2 id="modal-title"></h2>
+        </div>
+        <button id="modal-close" class="icon-btn" type="button" aria-label="Close dialog">✕</button>
+      </div>
+      <p id="modal-summary" class="modal-summary"></p>
+      <h3 class="modal-subheading" data-i18n="modal_highlights">ዋና ባህሪያት</h3>
+      <ul id="modal-features" class="modal-list"></ul>
+      <div id="modal-tags" class="tag-row"></div>
+      <div class="modal-footer">
+        <a id="modal-link" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer" hidden></a>
+        <button type="button" class="btn btn-secondary" data-close-modal="true" data-i18n="close">ዝጋ</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
