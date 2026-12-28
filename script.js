@@ -308,20 +308,23 @@
       announce("Sending your message...");
       cfSubmit.disabled = true;
       try {
-        const res = await fetch("https://formsubmit.co/ajax/millifeka@gmail.com", {
+        const res = await fetch("https://formspree.io/f/xkjbygrk", {
           method: "POST",
           headers: { Accept: "application/json" },
           body: new FormData(contactForm)
         });
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        const data = await res.json();
-        if (data.success === "true" || data.success === true) {
+        if (res.ok) {
           cfStatus.className = "form-status ok";
           cfStatus.textContent = "✓ Message sent successfully! I will get back to you soon.";
           announce("Message sent successfully! I will get back to you soon.");
           contactForm.reset();
         } else {
-          throw new Error(data.message || "Failed");
+          const data = await res.json().catch(() => null);
+          const errMsg = (data && data.errors && data.errors.map((err) => err.message).join(" "))
+            || "Could not send right now — please email millifeka@gmail.com directly.";
+          cfStatus.className = "form-status err";
+          cfStatus.textContent = errMsg;
+          announce(errMsg);
         }
       } catch (_) {
         cfStatus.className = "form-status err";
