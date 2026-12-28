@@ -199,7 +199,7 @@ body.light-theme .site-header {
   border-radius: 50%;
   filter: blur(85px);
   pointer-events: none;
-  opacity: 0.25;
+  opacity: 0.1;
 }
 
 .hero-glow-left {
